@@ -1,0 +1,113 @@
+/* Background Gradient */
+.signup-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ background-image: url("/src/assets/login-bg.png");
+  background-size: cover;
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+}
+
+/* Glass Card */
+.signup-card {
+  width: 380px;
+  padding: 40px 35px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  backdrop-filter: blur(12px);
+  text-align: center;
+  color: #fff;
+}
+
+/* Title */
+.title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #fff; /* white title */
+}
+
+.subtitle {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 25px;
+  color: rgba(255,255,255,0.7);
+}
+
+/* Input Box */
+.input-box {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px 14px 12px 40px;
+  font-size: 14px;
+  border: none;
+  outline: none;
+  background: transparent;
+  border-bottom: 1px solid rgba(255,255,255,0.4);
+  color: #fff;
+}
+
+.input-box input::placeholder {
+  color: rgba(255,255,255,0.6);
+}
+
+/* Icons */
+.input-icon {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(255,255,255,0.7);
+}
+
+/* Signup Button */
+.signup-btn {
+  width: 100%;
+  padding: 12px 0;
+  background: #ffffff; /* white button */
+  border: none;
+  border-radius: 6px;
+  margin-top: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #0f172a;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: #e3e6eb;
+}
+
+/* Already have account */
+.switch-text {
+  margin-top: 18px;
+  font-size: 14px;
+  color: rgba(255,255,255,0.7);
+}
+
+.switch-link {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+  margin-left: 5px;
+}
+
+.switch-link:hover {
+  opacity: 0.8;
+}
+
+/* Error Text */
+.error-text {
+  font-size: 12px;
+  color: #ff7373;
+  text-align: left;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}

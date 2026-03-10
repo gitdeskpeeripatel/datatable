@@ -1,0 +1,199 @@
+/* ==================== PAGE BACKGROUND ==================== */
+.list-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1e3c72, #16222a); /* login-style gradient */
+  padding-top: 50px;
+  padding-bottom: 40px;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+
+/* ==================== TITLE ==================== */
+.list-title {
+  flex: 1;
+  font-size: 28px;
+  font-weight: 600;
+  color: #a3cfff; /* pastel blue */
+  margin: 0;
+}
+
+/* ==================== HEADER FLEX ==================== */
+.list-container .row > .col-12.d-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* ==================== GLASS EFFECT ==================== */
+.glass {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(163, 207, 255, 0.2);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+/* ==================== SORT BUTTON ==================== */
+.sort-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.sort-btn {
+  padding: 8px 18px;
+  color: #a3cfff;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(163,207,255,0.4);
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.sort-btn:hover {
+  background: rgba(163,207,255,0.15);
+}
+
+/* ==================== SORT DROPDOWN ==================== */
+.sort-dropdown {
+  position: absolute;
+  right: 0;
+  top: 45px;
+  padding: 10px;
+  width: 160px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 8px;
+  backdrop-filter: blur(8px);
+  z-index: 10;
+}
+
+.sort-dropdown p {
+  margin: 0;
+  padding: 8px;
+  cursor: pointer;
+  color: #d7fff8;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.sort-dropdown p:hover {
+  background: rgba(163, 207, 255, 0.2);
+}
+
+/* ==================== TABLE ==================== */
+.list-table {
+  width: 100%;
+  color: #fff;
+  border-collapse: collapse;
+  overflow: hidden;
+}
+
+.list-table th {
+  background: rgba(163, 207, 255, 0.15);
+  color: #a3cfff;
+  padding: 12px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.list-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid rgba(163, 207, 255, 0.1);
+}
+
+.list-table tr:hover td {
+  background: rgba(163, 207, 255, 0.08);
+  transition: 0.2s;
+}
+
+/* ==================== TABLE BUTTONS ==================== */
+.btn-del {
+  background: #ff4c4c;
+  border: none;
+  color: #fff;
+  padding: 6px 12px;
+  margin-right: 6px;
+  border-radius: 6px;
+  transition: 0.2s;
+  cursor: pointer;
+}
+.btn-del:hover {
+  background: #ff7b7b;
+}
+
+.btn-edit {
+  background: #1e90ff;
+  border: none;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: 0.2s;
+  cursor: pointer;
+}
+.btn-edit:hover {
+  background: #61adff;
+}
+
+/* ==================== NO DATA ==================== */
+.no-data {
+  color: #ff9090;
+  font-size: 16px;
+  padding: 20px 0;
+  text-align: center;
+}
+
+/* ==================== PAGINATION ==================== */
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 8px;
+}
+
+.pagination button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  background: #a3cfff;
+  color: #16222a;
+  font-weight: 600;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.pagination button.active {
+  background: rgba(163, 207, 255, 0.2);
+  color: #a3cfff;
+}
+
+.pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 0 8px #a3cfff;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 576px) {
+  .list-container .row > .col-12.d-flex {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .sort-wrapper {
+    width: 100%;
+  }
+  .sort-btn {
+    width: 100%;
+  }
+  .sort-dropdown {
+    right: auto;
+    left: 0;
+  }
+}
